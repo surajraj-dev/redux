@@ -11,7 +11,7 @@ export function App() {
   fetchApi()
   return (
     <div>
-      
+       <h2>hello</h2>
     </div>
   )
 }
